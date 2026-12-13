@@ -1,5 +1,13 @@
 # RIVO NETZWERK – Changelog
 
+## 0.6.3 · Update Center
+
+- Eigenes dunkles RIVO-Updatefenster mit Versionsvergleich.
+- Downloadfortschritt mit Prozent und übertragenen Kilobytes.
+- Separate Prüf- und Installationsanzeige; Weiterspielen bei Updatefehlern.
+- Neuere gespeicherte Versionen übernehmen künftige Updateprüfungen.
+- Öffentlicher Versionsverlauf aus den Spieleinstellungen erreichbar.
+
 ## 0.6.2 · Private Update Edition
 
 - Privater Update-Kanal für berechtigte Geräte vorbereitet.
