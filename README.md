@@ -1,5 +1,15 @@
 # RIVO NETZWERK – Changelog
 
+## 0.7.1 · Desktop & Update Status
+
+- Automatische Windows-Desktop-Verknüpfung mit RIVO-Icon bei Spielstart.
+- Fester benutzerspezifischer Installationspfad; keine Administratorrechte erforderlich.
+- Unterstützt den tatsächlichen Windows-Desktop, einschließlich umgeleiteter Desktop-Ordner.
+- Bestehende Desktop-Verknüpfungen werden nicht überschrieben.
+- Regelmäßige Updateprüfung im Hintergrund alle zwei Minuten.
+- Update-Status in Startseite, Spieloberfläche und Einstellungen: aktuell, verfügbar, Freischaltung fehlt oder Kanal nicht erreichbar.
+- Bestehende Spielstände bleiben unverändert.
+
 ## 0.7.0 · Market & Network
 
 - Farbige OpenStreetMap-Stadtkarte als neue Standardeinstellung; alternative Nachtkarte mit weniger Entsättigung.
