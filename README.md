@@ -1,5 +1,16 @@
 # RIVO NETZWERK – Changelog
 
+## 0.7.0 · Market & Network
+
+- Farbige OpenStreetMap-Stadtkarte als neue Standardeinstellung; alternative Nachtkarte mit weniger Entsättigung.
+- Fließende Kartenbewegung mit CSS-Transformationen, Wiederverwendung vorhandener sichtbarer Kacheln und Zoom zum Mauszeiger.
+- Tarifportfolio mit bis zu 40 individuellen Produkten statt eines einzigen Tarifs.
+- Eigene Produktnamen, Netztechnologie, Download, Upload, Monatsbetrag und flexible bzw. feste Laufzeitoption.
+- Zeitlich begrenzte Rabattaktionen, automatische Rückkehr zum regulären Preis sowie Tarife pausieren und reaktivieren.
+- Simulierte Vertragsverteilung berücksichtigt kompatible ausgebaute Netze, Kapazität, Preise, Produktmerkmale, Reputation und Marketing.
+- Umsatzprognose und Monatsabrechnung berücksichtigen alle Produkte und aktuelle Aktionspreise.
+- Vorhandene Spielstände werden automatisch in das neue Tarifportfolio übernommen.
+
 ## 0.6.4 · Visual Identity
 
 - Offizielles RIVO NETZWERK-Logo auf Startseite, Hauptmenü und Spieloberfläche.
