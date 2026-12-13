@@ -1,5 +1,12 @@
 # RIVO NETZWERK – Changelog
 
+## 0.6.4 · Visual Identity
+
+- Offizielles RIVO NETZWERK-Logo auf Startseite, Hauptmenü und Spieloberfläche.
+- Eigenes Windows-EXE-Symbol in sieben Auflösungen von 16 bis 256 Pixeln.
+- Neues RIVO-Symbol im Update Center, Spielerprofil und App-Favicon.
+- Logos sind in der EXE enthalten; keine externen Bilddownloads nötig.
+
 ## 0.6.3 · Update Center
 
 - Eigenes dunkles RIVO-Updatefenster mit Versionsvergleich.
